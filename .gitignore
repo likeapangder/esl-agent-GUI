@@ -1,0 +1,29 @@
+# Environment variables (API Keys)
+.env
+
+# Student data and generated lesson plans (Privacy)
+students/
+plans/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Streamlit specifics
+.streamlit/credentials.toml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Claude Code task outputs
+*.output
